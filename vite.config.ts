@@ -1,3 +1,4 @@
+import { resolve } from "node:path";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
@@ -13,4 +14,12 @@ export default defineConfig({
   // GitHub Actions sets BASE_PATH from the Pages site (works for
   // user sites and project sites). Local dev stays at /.
   base: pagesBase(),
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, "index.html"),
+        classic: resolve(__dirname, "classic/index.html"),
+      },
+    },
+  },
 });
