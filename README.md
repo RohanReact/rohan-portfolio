@@ -1,6 +1,6 @@
 # Rohan Misal
 
-Personal portfolio site (React + Vite). Live: [rohanmisal.github.io/rohan-portfolio](https://rohanmisal.github.io/rohan-portfolio/)
+Personal portfolio site (React + Vite). Live: [rohanreact.github.io/rohan-portfolio](https://rohanreact.github.io/rohan-portfolio/). The previous design stays at [/classic/](https://rohanreact.github.io/rohan-portfolio/classic/).
 
 ## Local
 
